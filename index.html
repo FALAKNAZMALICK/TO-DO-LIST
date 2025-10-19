@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mood-Based To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧘 Mood To-Do List</h1>
+
+    <select id="moodSelector">
+      <option value="Happy">😊 Happy</option>
+      <option value="Stressed">😣 Stressed</option>
+      <option value="Lazy">😴 Lazy</option>
+      <option value="Focused">🎯 Focused</option>
+    </select>
+
+    <div class="quote" id="quoteBox">Select a mood to get inspired!</div>
+
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="Add a task..." />
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    <button onclick="toggleZenMode()">🧘 Toggle Zen Mode</button>
+
+    <ul id="taskList"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
